@@ -1,0 +1,8 @@
+# Too large for GitHub (100 MB file limit). Keep locally after clone.
+model/model.onnx
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
